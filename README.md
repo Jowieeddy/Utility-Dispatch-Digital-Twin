@@ -1,3 +1,23 @@
+## Generalizable Planning Framework
+
+While demonstrated using a utility dispatch case, the underlying architecture is broadly applicable to:
+
+- Infrastructure capacity planning
+- Industrial production scheduling
+- Policy-constrained capital allocation
+- Portfolio optimization under regulatory limits
+- Energy transition scenario analysis
+
+The core design pattern is:
+
+Excel inputs → MILP decision engine → Scenario runner → Decision-support outputs
+
+This structure separates:
+- Planning assumptions
+- Optimization logic
+- Scenario evaluation
+- Executive interpretation
+  
 # Utility Dispatch Digital Twin — Planning Decision Support System (MILP)
 
 This repository implements a constraint-based utility dispatch digital twin for planning decision support under carbon policy constraints.  
