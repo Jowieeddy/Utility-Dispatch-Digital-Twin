@@ -1,6 +1,6 @@
 # Utility Dispatch Digital Twin — Planning Decision Support System (MILP)
 
-This project is a lightweight **utility dispatch digital twin** for planning decision support.  
+This repository implements a constraint-based utility dispatch digital twin for planning decision support under carbon policy constraints.  
 It recommends a least-cost generation mix while enforcing an **emissions cap**, and it runs **scenario analysis** from an Excel input file.
 
 The decision engine is a **Mixed-Integer Linear Program (MILP)** using **Python + PuLP** with a binary thermal commitment decision:
@@ -11,10 +11,30 @@ The decision engine is a **Mixed-Integer Linear Program (MILP)** using **Python 
 
 ## What It Answers
 
-- What generation mix should the utility dispatch (thermal vs low-carbon)?
-- Will the plan be feasible under the emissions cap and capacity limits?
-- How do costs and emissions trade off across planning scenarios?
-- When does the thermal unit need to be committed?
+Utilities operate under competing pressures:
+- Reliability requirements
+- Carbon policy constraints
+- Capacity limitations
+- Cost containment
+
+This digital twin demonstrates how emissions caps reshape dispatch economics and can create infeasibility under demand growth or aggressive climate targets.
+
+The system shows when:
+- Policy is the binding constraint
+- Capacity expansion is required
+- Demand growth breaks feasibility
+- Thermal commitment is structurally necessary
+
+
+## Model Scope and Simplifications
+
+This model represents a simplified single-node dispatch problem and does not include:
+- Multi-period unit commitment
+- Transmission constraints
+- Startup ramping dynamics
+- Stochastic uncertainty
+
+The focus is planning sensitivity analysis, not operational simulation.
 
 ---
 
